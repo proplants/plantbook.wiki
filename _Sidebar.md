@@ -1,2 +1,2 @@
 # asdasd
-  [sub][sub1]
+  [sub](/subb/sub1)
