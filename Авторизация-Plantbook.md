@@ -1,6 +1,6 @@
 # Авторизация Plantbook
 ## Архитектура (общая)
-## Архитектура (server - postgres)
+## Архитектура (postgres - server)
 ## Архитектура (server - client)
 ## Архитектура (client - frontend)
 
