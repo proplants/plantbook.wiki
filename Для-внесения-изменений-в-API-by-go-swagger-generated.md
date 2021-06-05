@@ -4,9 +4,11 @@
 
 по спеке, которая лежит по пути `api/swagger/swagger.yaml`, генерируем АПИ сервер командой 
 
-```bash
 # after change spec run command below...
+```bash
 swagger generate server -t internal/api -A plantbook -f ./api/swagger/swagger.yaml --main-package=../../../cmd/plantbook-server
+```
+```bash
 # for help type: swagger generate server --help  
 -t internal/api # path for put generated files
 -A plantbook # application name
